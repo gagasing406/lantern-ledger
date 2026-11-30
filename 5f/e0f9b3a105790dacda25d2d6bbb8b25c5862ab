@@ -1,0 +1,60 @@
+.gitignore
+  h_3c7ea4038a58c3 1-4
+.kiro/README.md
+  h_3c7ea4038a58c3 1-17
+.kiro/specs/lantern-ledger/01-requirements.md
+  h_3c7ea4038a58c3 1-26
+.kiro/specs/lantern-ledger/02-design.md
+  h_3c7ea4038a58c3 1-41
+.kiro/specs/lantern-ledger/03-tasks.md
+  h_3c7ea4038a58c3 1-22
+LICENSE
+  h_3c7ea4038a58c3 1-21
+README.md
+  h_3c7ea4038a58c3 1-49
+apps/household-maintenance/app.ts
+  h_3c7ea4038a58c3 1-129
+apps/household-maintenance/index.html
+  h_3c7ea4038a58c3 1-66
+apps/release-prep/app.ts
+  h_3c7ea4038a58c3 1-141
+apps/release-prep/index.html
+  h_3c7ea4038a58c3 1-74
+package.json
+  h_3c7ea4038a58c3 1-21
+scripts/build.mjs
+  h_3c7ea4038a58c3 1-50
+scripts/create_repo.mjs
+  h_3c7ea4038a58c3 1-87
+scripts/push_repo.mjs
+  h_3c7ea4038a58c3 1-81
+scripts/windmill_gh.mjs
+  h_3c7ea4038a58c3 1-32
+scripts/windmill_read_fields.mjs
+  h_3c7ea4038a58c3 1-21
+shared/src/domain.ts
+  h_3c7ea4038a58c3 1-215
+shared/src/fixtures.ts
+  h_3c7ea4038a58c3 1-69
+shared/src/idb-store.ts
+  h_3c7ea4038a58c3 1-65
+shared/src/ui.ts
+  h_3c7ea4038a58c3 1-32
+shared/styles/app.css
+  h_3c7ea4038a58c3 1-89
+shared/tests/domain.test.mjs
+  h_3c7ea4038a58c3 1-130
+tsconfig.json
+  h_3c7ea4038a58c3 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5fe0f9b3a105790dacda25d2d6bbb8b25c5862ab",
+  "prompts": {},
+  "humans": {
+    "h_3c7ea4038a58c3": {
+      "author": "Gagandeep Singh <gagandeep.singh@agentfirstinbox.com>"
+    }
+  }
+}
