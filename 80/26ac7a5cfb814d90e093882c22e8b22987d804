@@ -1,0 +1,18 @@
+.kiro/README.md
+  h_b23a6a8439c0dd 22-32,37-40,42-48,50-54
+README.md
+  h_b23a6a8439c0dd 51-56,59
+scripts/daytona_devpost_submit.mjs
+  h_b23a6a8439c0dd 1-222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8026ac7a5cfb814d90e093882c22e8b22987d804",
+  "prompts": {},
+  "humans": {
+    "h_b23a6a8439c0dd": {
+      "author": "unknown"
+    }
+  }
+}
