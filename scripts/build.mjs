@@ -40,8 +40,8 @@ p{color:#94a3b8}
 <body>
 <h1>Lantern Ledger</h1>
 <p>Local-first deadline and evidence tracker. Open either demo app:</p>
-<a href="apps/household-maintenance/index.html">🏠 Household Maintenance</a>
-<a href="apps/release-prep/index.html">🚀 Open-source Release Prep</a>
+<a href="apps/household-maintenance/">🏠 Household Maintenance</a>
+<a href="apps/release-prep/">🚀 Open-source Release Prep</a>
 <p style="margin-top:2rem;font-size:.9rem">MIT · built for Kiroween Skeleton Crew · source on GitHub</p>
 </body>
 </html>`;
