@@ -1,0 +1,20 @@
+.kiro/README.md
+  h_b23a6a8439c0dd 7-25,29-35,37-39
+README.md
+  h_b23a6a8439c0dd 14-15,45-57
+scripts/devpost_submit.mjs
+  h_b23a6a8439c0dd 1-108
+scripts/try_aws_builder.mjs
+  h_b23a6a8439c0dd 1-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d7b21ec15cf1da97694a9b920049bc17d8b9fdf7",
+  "prompts": {},
+  "humans": {
+    "h_b23a6a8439c0dd": {
+      "author": "unknown"
+    }
+  }
+}
