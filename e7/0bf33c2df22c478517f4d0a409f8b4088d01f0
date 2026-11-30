@@ -1,0 +1,16 @@
+.kiro/README.md
+  h_06313be9579d8e 53-62
+README.md
+  h_06313be9579d8e 15,53-57,59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e70bf33c2df22c478517f4d0a409f8b4088d01f0",
+  "prompts": {},
+  "humans": {
+    "h_06313be9579d8e": {
+      "author": "gagasing406 <gagandeep.singh@agentfirstinbox.com>"
+    }
+  }
+}
