@@ -12,7 +12,7 @@ UI toolkit. Data stays in the browser; import/export uses deterministic JSON.
 ## Live demo
 
 - <https://lantern-ledger-7ds.pages.dev/> (Cloudflare Pages free tier, deployed from this repo)
-- Demo video: blocked — see **Blockers** below and `.kiro/README.md`.
+- Demo video: <https://pomf2.lain.la/f/4h5wvndy.webm> (lawful free host; Devpost requires YouTube/Vimeo, see **Blockers**)
 
 ## Run locally
 
@@ -50,13 +50,14 @@ The live attempt and exact blocker are recorded in `.kiro/README.md`.
 
 - **AWS Builder ID / Kiro CLI**: attempted via remote sandbox browser; blocked
   by remote-browser provider capacity/egress. Details in `.kiro/README.md`.
-- **Devpost submission**: attempted via Daytona sandbox browser; blocked because
-  the Daytona sandbox cannot reach `devpost.com` (`ERR_CONNECTION_RESET`). All
-  other wired remote-browser providers are disabled. See
-  `scripts/daytona_devpost_submit.mjs`.
+- **Devpost final submission**: registration and project draft succeeded via the
+  Devpost MCP API, but final submission is blocked because Devpost only accepts
+  YouTube or Vimeo demo-video URLs. No fleet YouTube/Vimeo account exists, and
+  creating a phone-verified account is outside the approved fleet channels.
+  See `/home/devmaster/src/repay-fleet-ops/chief-driver/done/12-kiroween-submit.result.md`.
 - **YouTube/Vimeo demo video**: no fleet YouTube or Vimeo account credentials
-  exist in Windmill, and creating a new public-upload account would require a
-  phone-verified signup outside the approved fleet channels.
+  exist in Windmill. The demo video was uploaded to a lawful free host
+  (`https://pomf2.lain.la/f/4h5wvndy.webm`) per the approved fallback plan.
 
 ## License
 

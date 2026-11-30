@@ -50,5 +50,13 @@ Kiro route remains blocked.
 A separate Daytona sandbox automation script (`scripts/daytona_devpost_submit.mjs`)
 attempted to log in to Devpost and submit to `kiroween.devpost.com`. It failed
 at the first network hop because Daytona sandbox egress to `devpost.com` is
-blocked (`ERR_CONNECTION_RESET`). All other wired remote-browser providers are
-disabled, so the Devpost submission could not be completed autonomously.
+blocked (`ERR_CONNECTION_RESET`).
+
+**Updated 2026-11-30:** Access was later achieved via the Devpost MCP OAuth flow
+using the existing Devpost/GitHub session. Registration succeeded
+(`registration_id: 3494935`) and the project draft was created at
+https://devpost.com/software/lantern-ledger (project id `1571895`). Final
+submission is blocked because Devpost only accepts YouTube or Vimeo demo-video
+URLs, and no fleet YouTube/Vimeo account exists (phone-verified signup not
+available). The full result is recorded in
+`/home/devmaster/src/repay-fleet-ops/chief-driver/done/12-kiroween-submit.result.md`.
