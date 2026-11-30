@@ -1,0 +1,21 @@
+{
+  "name": "lantern-ledger",
+  "version": "1.0.0",
+  "description": "Local-first deadline and evidence tracker with two demo apps.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "test": "node --test shared/tests/**/*.test.mjs",
+    "serve": "npx serve dist -l 3000",
+    "deploy": "wrangler pages deploy dist --project-name lantern-ledger --branch main"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "wrangler": "^4.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gagasing406/lantern-ledger.git"
+  }
+}

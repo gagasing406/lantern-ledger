@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Ledger — Release Prep</title>
+<link rel="stylesheet" href="../../shared/styles/app.css">
+</head>
+<body>
+<header>
+  <h1>🚀 Open-source Release Prep</h1>
+  <nav>
+    <a href="../household-maintenance/index.html">Switch to Household Maintenance →</a>
+    <a href="../../index.html">← Home</a>
+  </nav>
+</header>
+<main>
+  <section class="card" aria-labelledby="add-title">
+    <h2 id="add-title">Add checklist item</h2>
+    <form id="add-form">
+      <label>Title
+        <input id="title" type="text" required maxlength="200" placeholder="e.g. Write changelog">
+      </label>
+      <label>Detail
+        <input id="detail" type="text" maxlength="2000" placeholder="Acceptance or notes">
+      </label>
+      <label>Milestone due
+        <input id="due" type="datetime-local" required>
+      </label>
+      <label>Time zone
+        <input id="zone" type="text" list="zones" value="UTC" required>
+        <datalist id="zones">
+          <option value="UTC">
+          <option value="America/Los_Angeles">
+          <option value="America/New_York">
+          <option value="Europe/London">
+          <option value="Asia/Tokyo">
+        </datalist>
+      </label>
+      <label>Tag
+        <select id="tag">
+          <option value="docs">docs</option>
+          <option value="legal">legal</option>
+          <option value="qa">qa</option>
+          <option value="infra">infra</option>
+        </select>
+      </label>
+      <label>Evidence URL
+        <input id="evidence-url" type="url" maxlength="1000" placeholder="https://github.com/.../pull/1">
+      </label>
+      <button type="submit">Add</button>
+    </form>
+  </section>
+
+  <section class="card" aria-labelledby="list-title">
+    <h2 id="list-title">Release checklist</h2>
+    <input id="filter" type="search" placeholder="Filter items..." aria-label="Filter items">
+    <ul id="list" class="task-list"></ul>
+  </section>
+
+  <section class="card" aria-labelledby="io-title">
+    <h2 id="io-title">Import / Export</h2>
+    <button id="export-btn" type="button">Export JSON</button>
+    <button id="seed-btn" type="button">Load fixtures</button>
+    <button id="clear-btn" type="button" class="danger">Clear local data</button>
+    <label class="file-label">Import JSON
+      <input id="import-file" type="file" accept=".json,application/json">
+    </label>
+    <pre id="io-status" class="status" role="status"></pre>
+  </section>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

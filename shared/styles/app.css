@@ -1,0 +1,89 @@
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --border: #334155;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-2: #7dd3fc;
+  --danger: #f87171;
+  --ok: #4ade80;
+  --warn: #facc15;
+}
+* { box-sizing: border-box; }
+body {
+  font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 20px;
+}
+header {
+  max-width: 760px;
+  margin: 0 auto 1rem;
+}
+header h1 { margin: 0 0 .5rem; color: var(--accent); font-size: 1.6rem; }
+nav { display: flex; gap: .75rem; flex-wrap: wrap; }
+nav a { color: var(--accent-2); text-decoration: none; }
+main { max-width: 760px; margin: 0 auto; display: grid; gap: 1rem; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+}
+h2 { margin-top: 0; font-size: 1.15rem; color: var(--accent-2); }
+label { display: block; margin: .6rem 0; }
+input, button {
+  font: inherit;
+  padding: .55rem .75rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  width: 100%;
+}
+input:focus, button:focus { outline: 3px solid var(--accent); }
+button {
+  background: var(--accent);
+  color: #0f172a;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  margin-top: .4rem;
+}
+button:hover { filter: brightness(1.1); }
+button.danger { background: var(--danger); color: #fff; }
+.file-label { margin-top: .8rem; }
+.status { white-space: pre-wrap; font-size: .9rem; color: var(--muted); }
+.task-list { list-style: none; padding: 0; margin: 0; }
+.task-list li {
+  border-bottom: 1px solid var(--border);
+  padding: .75rem 0;
+}
+.task-list li:last-child { border-bottom: none; }
+.badge {
+  display: inline-block;
+  font-size: .75rem;
+  font-weight: 700;
+  padding: .15rem .5rem;
+  border-radius: 999px;
+  margin-left: .5rem;
+  text-transform: uppercase;
+}
+.badge.overdue { background: var(--danger); color: #fff; }
+.badge.today { background: var(--warn); color: #000; }
+.badge.upcoming { background: var(--ok); color: #000; }
+.meta { color: var(--muted); font-size: .9rem; margin: .2rem 0; }
+.evidence { display: flex; flex-wrap: wrap; gap: .4rem; margin: .4rem 0; }
+.evidence span {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: .2rem .5rem;
+  font-size: .85rem;
+}
+@media (max-width: 480px) {
+  body { padding: 12px; }
+  header h1 { font-size: 1.35rem; }
+}
