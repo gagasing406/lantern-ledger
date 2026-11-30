@@ -1,0 +1,14 @@
+package-lock.json
+  h_b23a6a8439c0dd 1-2142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cebbd23f7f37b04ce0b33898220f52a4ef6a9bea",
+  "prompts": {},
+  "humans": {
+    "h_b23a6a8439c0dd": {
+      "author": "unknown"
+    }
+  }
+}
