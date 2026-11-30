@@ -19,21 +19,36 @@ sign-up page:
 - Email entered: `gagandeep.singh@agentfirstinbox.com`.
 - Page state after landing: no captcha, but clicking "Continue with email"
   triggered a navigation before the next step could be captured.
-- Provider status:
-  - Steel: `402 Your account is out of credits` — cannot start new sessions.
-  - Hyperbrowser: `429 Maximum number of active sessions (1) reached` — the
-    single active session from the first attempt was still held.
+
+**Remote-browser provider status (live checks):**
+
+- Steel: `402 Your account is out of credits` — cannot start new sessions.
+- Hyperbrowser: `429 Maximum number of active sessions (1) reached` — single
+  active-session limit on the fleet plan is exhausted.
+- Daytona (has API key and starts): outbound HTTPS to AWS sign-in and Devpost
+  returns connection failures (`curl` HTTP code `000`, Playwright
+  `ERR_CONNECTION_RESET`), so it cannot reach the AWS Builder ID or Devpost
+  sites from the sandbox egress.
+- E2B: sandbox creation returns `403 Forbidden` — fleet E2B access is blocked.
 
 ## Outcome
 
 - [x] AWS Builder ID sign-up page reached and email entered via remote browser
-- [ ] AWS Builder ID fully created — blocked by remote-browser provider capacity
-      (no active credits/session slot)
-- [ ] Kiro CLI installed and logged in — blocked because AWS Builder ID is not
-      verified
+- [ ] AWS Builder ID fully created — blocked: no active Steel/Hyperbrowser
+      session, and Daytona/E2B cannot reach AWS from the sandbox.
+- [ ] Kiro CLI installed and logged in — blocked because AWS Builder ID cannot
+      be verified.
 - [x] `.kiro/specs/lantern-ledger` produced manually as fallback requirements,
-      design and task specs, since Kiro assistance could not be verified live.
+      design and task specs, since live Kiro assistance could not be verified.
 
-The blocker is provider capacity, not account credentials. The `.kiro/specs`
-files represent the best available substitute spec set while the Kiro route
-remains blocked.
+The blocker is sandbox-provider capacity/egress, not account credentials. The
+`.kiro/specs` files represent the best available substitute spec set while the
+Kiro route remains blocked.
+
+## Devpost submission attempt
+
+A separate Daytona sandbox automation script (`scripts/daytona_devpost_submit.mjs`)
+attempted to log in to Devpost and submit to `kiroween.devpost.com`. It failed
+at the first network hop because Daytona sandbox egress to `devpost.com` is
+blocked (`ERR_CONNECTION_RESET`). All other wired remote-browser providers are
+disabled, so the Devpost submission could not be completed autonomously.

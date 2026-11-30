@@ -48,13 +48,15 @@ The live attempt and exact blocker are recorded in `.kiro/README.md`.
 
 ## Blockers
 
-- **AWS Builder ID / Kiro CLI**: attempted via remote sandbox browser; exact
-  outcome recorded in `.kiro/README.md`.
+- **AWS Builder ID / Kiro CLI**: attempted via remote sandbox browser; blocked
+  by remote-browser provider capacity/egress. Details in `.kiro/README.md`.
+- **Devpost submission**: attempted via Daytona sandbox browser; blocked because
+  the Daytona sandbox cannot reach `devpost.com` (`ERR_CONNECTION_RESET`). All
+  other wired remote-browser providers are disabled. See
+  `scripts/daytona_devpost_submit.mjs`.
 - **YouTube/Vimeo demo video**: no fleet YouTube or Vimeo account credentials
   exist in Windmill, and creating a new public-upload account would require a
-  phone-verified signup outside the approved fleet channels. A screen-capture
-  file was produced in the sandbox (see `.kiro/README.md`) but could not be
-  uploaded to an accepted host.
+  phone-verified signup outside the approved fleet channels.
 
 ## License
 
